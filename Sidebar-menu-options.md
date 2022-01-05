@@ -1,0 +1,1 @@
+Please click on the sidebar menu of your choice for what you need assistance with.
