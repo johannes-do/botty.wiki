@@ -15,11 +15,17 @@ After those are installed.. Instructions are as follows.
 
 ![](https://user-images.githubusercontent.com/20713301/148295796-feae1253-55fc-4b3f-9dac-5f84cb7c5038.png)
 
-3: In the CMD prompt you now have open, you'll want to set the root to where you want the botty file to be.  Most prefer desktop, so in the CMD prompt we'll type this out. 
+3: In the CMD prompt you now have open, you'll want to set the root to where you want the botty file to be.  Most prefer desktop, so in the CMD prompt we'll type this out.    
 
 cd c:\users\YourUserName\desktop   (change YourUserName) to what your pcs username is. 
 
-4: Now that the root is set we can run a group of commands all at once.  We'll copy and paste this all into the CMD prompt
+You can also open the directory in file explorer and highlight the upper bar to copy the path.  And in the CMD just type cd then paste that directory.
+
+![](https://user-images.githubusercontent.com/20713301/148301882-d2e4068b-7c4b-4c5a-81e5-1ead8ab561b7.png)
+
+![](https://user-images.githubusercontent.com/20713301/148302061-5b5da182-ac9e-40b6-9d3a-1a1fa2711cff.png)
+
+4: Now that the root is set we can run a few commands in the CMD.  
 
 
 `git clone https://github.com/aeon0/botty.git`
@@ -48,6 +54,8 @@ Now at this menu we can open d2r, go to the character select screen and make sur
 
 ![](https://user-images.githubusercontent.com/20713301/148297372-edf4fbca-0c97-4ee2-a2fe-21ea7c450fc4.png)
 
+
+Once all this is set, you can run the bot from the run.bat file located in the botty folder.
 
 
 
