@@ -17,7 +17,7 @@ After those are installed.. Instructions are as follows.
 
 3: In the CMD prompt you now have open, you'll want to set the root to where you want the botty file to be.  Most prefer desktop, so in the CMD prompt we'll type this out. 
 
-cd c:\users\YourUsername\desktop
+cd c:\users\YourUserName\desktop   (change YourUserName) to what your pcs username is. 
 
 4: Now that the root is set we can run a group of commands all at once.  We'll copy and paste this all into the CMD prompt
 
