@@ -1,11 +1,8 @@
-1. The first step will be making sure you are logged into your own github.  After you log in, click on the fork button.  Once you have done those two, move on to the next step
-![](https://user-images.githubusercontent.com/20713301/148287286-b57fc10d-968f-4d38-947c-e3e71a904052.png)
-
-2. Next step you will have to open your discordapp, and click on the plus sign to create a new server.  Or use another server that you have primary control over.
+1. First step you will have to open your discord app, and click on the plus sign to create a new server.  Or use another server that you have primary control over.
 ![](https://user-images.githubusercontent.com/20713301/148288965-3ea90987-bcbb-477a-b9b0-91ed149fa8da.png)
 
-3. Now you will click on the little gear by your general chat. 
-4. Select "Integrations"
+2. Now you will click on the little gear by your general chat. 
+3. Select "Integrations"
 
 ![](https://user-images.githubusercontent.com/20713301/148287291-d8260d86-a9a5-4f44-9daa-326b6b89df5c.png)           ![](https://user-images.githubusercontent.com/20713301/148287292-9199ecc6-6816-4b07-84f6-25f151a18f1b.png)
 
